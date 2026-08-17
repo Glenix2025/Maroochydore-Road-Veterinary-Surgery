@@ -1,0 +1,6 @@
+{
+  "name": "Maroochydore Road Vet AI Assistant",
+  "description": "Interactive AI chatbot demo for Maroochydore Road Veterinary Surgery, answering visitor questions warmly using official clinic FAQs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
